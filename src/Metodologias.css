@@ -1,0 +1,27 @@
+.met-section { text-align: center; padding: 20px; color: white; }
+.met-title { font-size: 2.5rem; margin-bottom: 10px; }
+.met-subtitle { font-size: 1.5rem; margin-bottom: 20px; }
+.met-desc { max-width: 800px; margin: 0 auto 30px; font-size: 0.9rem; line-height: 1.4; }
+.met-types-title { margin-bottom: 40px; border-top: 1px solid #444; padding-top: 40px; }
+
+.met-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 900px; margin: 0 auto; }
+.m-btn { border: none; padding: 10px 0; width: 200px; color: white; font-weight: bold; border-radius: 5px; cursor: pointer; }
+
+.m-cascada { background: #6332fa; }
+.m-v { background: #6c757d; }
+.m-agiles { background: #00965e; }
+.m-scrum { background: #d8004d; }
+.m-kanban { background: #ffc107; color: black; }
+.m-xp { background: #00c4f3; }
+.m-hibridas { background: #212529; }
+
+.jira-section { margin-top: 50px; }
+.jira-link { color: #6332fa; text-decoration: none; border: 1px solid #6332fa; padding: 5px 20px; border-radius: 5px; }
+
+.m-overlay { position: fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); display:flex; justify-content:center; align-items:center; z-index:2000; }
+.m-modal { background: #e9edeb; color: #55433c; padding: 40px; border-radius: 10px; width: 70%; max-width: 700px; position: relative; text-align: left; }
+.m-close { position: absolute; top: 10px; right: 20px; background: none; border: none; font-size: 30px; cursor: pointer; color: #999; }
+.m-t { font-size: 2rem; margin: 0; color: #55433c; }
+.m-s { color: #8b735b; font-style: italic; margin-bottom: 20px; }
+.m-body p { margin: 5px 0; font-size: 0.95rem; }
+.m-f { margin-top: 20px; font-size: 0.85rem; color: #777; border-top: 1px solid #ccc; padding-top: 10px; }
